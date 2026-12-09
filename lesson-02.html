@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <title>Lesson 02: Describing Theme Feelings &amp; Guest Emotions • Studio for Alessia</title>
+
+  <!-- Google Fonts: Fraunces & Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Fraunces"', 'Georgia', 'serif'],
+            sans: ['"Outfit"', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            fairy: {
+              bg: '#faf6f0',
+              card: '#ffffff',
+              parchment: '#fefaf5',
+              border: '#eddcd2',
+              borderLight: '#f3e8e2',
+              coral: '#e06443',
+              coralHover: '#cd5637',
+              gold: '#d97706',
+              amber: '#f59e0b',
+              sage: '#43795b',
+              charcoal: '#292524',
+              muted: '#78716c',
+            }
+          },
+          boxShadow: {
+            'soft': '0 10px 30px -6px rgba(180, 130, 90, 0.08), 0 2px 8px rgba(0, 0, 0, 0.02)',
+            'hover': '0 16px 36px -8px rgba(180, 130, 90, 0.16), 0 4px 12px rgba(0, 0, 0, 0.04)',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #faf6f0;
+      background-image:
+        radial-gradient(circle at 10% 15%, rgba(254, 243, 199, 0.45) 0%, transparent 45%),
+        radial-gradient(circle at 90% 75%, rgba(255, 237, 213, 0.45) 0%, transparent 45%),
+        radial-gradient(circle at 50% 50%, rgba(250, 246, 240, 1) 0%, transparent 100%);
+      background-attachment: fixed;
+    }
+    .magical-card {
+      background: #ffffff;
+      border: 1px solid #eddcd2;
+      border-radius: 1.5rem;
+      box-shadow: 0 10px 30px -6px rgba(180, 130, 90, 0.08), 0 2px 8px rgba(0, 0, 0, 0.02);
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .magical-card:hover {
+      box-shadow: 0 16px 36px -8px rgba(180, 130, 90, 0.14), 0 4px 12px rgba(0, 0, 0, 0.03);
+    }
+    .pill-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.35rem 0.85rem;
+      border-radius: 9999px;
+      font-size: 0.75rem;
+      font-weight: 500;
+    }
+    .sparkle-btn {
+      background: linear-gradient(135deg, #e06443 0%, #ea580c 100%);
+      color: white;
+      transition: all 0.2s ease;
+    }
+    .sparkle-btn:hover {
+      background: linear-gradient(135deg, #ea580c 0%, #d94e2b 100%);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(224, 100, 67, 0.3);
+    }
+    .speak-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      padding: 0.2rem 0.55rem;
+      border-radius: 9999px;
+      font-size: 0.7rem;
+      font-weight: 500;
+      background: #fefaf5;
+      border: 1px solid #eddcd2;
+      color: #78716c;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .speak-btn:hover {
+      background: #fff7ed;
+      color: #e06443;
+      border-color: #fdba74;
+    }
+    .upgrade-answer {
+      display: none;
+    }
+    .upgrade-card.revealed .upgrade-answer {
+      display: block;
+    }
+    .upgrade-card.revealed .upgrade-prompt-hint {
+      display: none;
+    }
+  </style>
+</head>
+<body class="text-fairy-charcoal font-sans antialiased min-h-screen py-8 md:py-14 px-4 sm:px-6">
+
+  <!-- Main Container -->
+  <div class="max-w-5xl mx-auto space-y-12">
+
+    <!-- Top Navigation Bar -->
+    <header class="flex flex-wrap items-center justify-between gap-4 border-b border-fairy-border/80 pb-4 text-xs">
+      <div class="inline-flex items-center gap-2 text-fairy-gold font-medium">
+        <i class="fa-solid fa-wand-magic-sparkles"></i>
+        <span>The Magic of English • Lesson 02 for Alessia</span>
+      </div>
+      <div class="flex flex-wrap items-center gap-2.5">
+        <a href="index.html" class="px-3.5 py-2 rounded-full bg-white border border-fairy-border text-fairy-muted hover:text-fairy-charcoal transition">
+          <i class="fa-solid fa-compass mr-1"></i> Roadmap
+        </a>
+        <a href="lesson-01.html" class="px-3.5 py-2 rounded-full bg-white border border-fairy-border text-fairy-muted hover:text-fairy-charcoal transition">
+          ← Lesson 01
+        </a>
+        <a href="homework.html" class="sparkle-btn inline-flex items-center gap-2 px-4 py-2 rounded-full font-medium text-xs shadow-soft">
+          <i class="fa-solid fa-gamepad"></i>
+          <span>Homework Portal</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- Quick Section Jump Nav -->
+    <nav class="flex flex-wrap items-center gap-2 text-[11px]">
+      <span class="text-fairy-muted font-medium mr-1">In this lesson:</span>
+      <a href="#mood-archetypes" class="px-3 py-1 rounded-full bg-white border border-fairy-border hover:border-fairy-coral text-stone-700 transition">1. Theme Moods</a>
+      <a href="#guest-emotions" class="px-3 py-1 rounded-full bg-white border border-fairy-border hover:border-fairy-coral text-stone-700 transition">2. Guest Feelings</a>
+      <a href="#false-friends" class="px-3 py-1 rounded-full bg-white border border-fairy-border hover:border-fairy-coral text-stone-700 transition">3. Italian Traps</a>
+      <a href="#upgrade-clinic" class="px-3 py-1 rounded-full bg-white border border-fairy-border hover:border-fairy-coral text-stone-700 transition">4. Word Upgrade Clinic</a>
+      <a href="#formulas" class="px-3 py-1 rounded-full bg-white border border-fairy-border hover:border-fairy-coral text-stone-700 transition">5. Sentence Formulas</a>
+      <a href="#interactive-lab" class="px-3 py-1 rounded-full bg-white border border-fairy-border hover:border-fairy-coral text-stone-700 transition">6. Interactive Lab</a>
+      <a href="#lesson-plan" class="px-3 py-1 rounded-full bg-white border border-fairy-border hover:border-fairy-coral text-stone-700 transition">7. 50-Min Class Flow</a>
+    </nav>
+
+    <!-- Welcome Hero -->
+    <div class="space-y-4">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-orange-100/70 text-fairy-coral text-xs font-medium border border-orange-200/80">
+        <i class="fa-solid fa-masks-theater text-[11px]"></i>
+        <span>MODULE 02 • ATMOSPHERIC SHOW WRITING &amp; EMOTIONAL DESIGN</span>
+      </div>
+      <h1 class="text-3xl sm:text-5xl lg:text-6xl font-serif text-fairy-charcoal font-semibold tracking-tight leading-tight">
+        Painting Moods. <span class="italic text-fairy-coral font-normal">Evoking Emotion.</span> ✨
+        <span class="block text-xl sm:text-2xl lg:text-3xl font-serif text-fairy-muted font-normal mt-1.5">Descrivere l'Atmosfera dei Temi e le Emozioni nei Parchi.</span>
+      </h1>
+      <p class="text-fairy-muted text-sm sm:text-base max-w-3xl font-normal leading-relaxed">
+        Great themed design is never just walls, rockwork, or paint—it is a <strong>designed feeling</strong>. In this lesson, you will learn how to describe the <em>mood and atmosphere</em> of any themed world and express <em>exactly how guests feel</em> as they walk through it.
+        <span class="block text-xs sm:text-sm text-stone-500 italic mt-1.5">🇮🇹 Un grande parco tematico non è solo architettura: è un'emozione progettata. Qui impariamo a descrivere il carattere atmosferico di un tema e i sentimenti che suscita negli ospiti.</span>
+      </p>
+
+      <!-- Core Quote Banner -->
+      <div class="p-5 rounded-2xl bg-white border border-fairy-border text-xs text-fairy-muted flex items-start gap-3.5 shadow-soft">
+        <span class="text-2xl not-italic">🎭</span>
+        <div class="space-y-1">
+          <span class="font-semibold text-fairy-charcoal text-sm block">The Imagineering Principle — Architecture as Emotion:</span>
+          <p class="leading-relaxed">
+            <em>"People will forget what you built, and they may even forget the name of the ride—but they will never forget how a space made them <strong>feel</strong>."</em>
+            <span class="block text-stone-500 italic mt-1">🇮🇹 Regola d'oro: ogni scelta di luce, colore, musica e materiale serve a creare un'atmosfera (<strong>theme mood</strong>) che genera un'emozione precisa (<strong>guest feeling</strong>).</span>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============================================================== -->
+    <!-- PART 1: THE 6 THEME MOOD ARCHETYPES                            -->
+    <!-- ============================================================== -->
+    <section id="mood-archetypes" class="space-y-6">
+      <div class="border-b border-fairy-border/80 pb-3 flex flex-wrap items-end justify-between gap-2">
+        <div>
+          <span class="text-xs uppercase tracking-wider text-fairy-gold font-semibold block">Part 1 • Atmospheric Vocabulary</span>
+          <h2 class="text-2xl sm:text-3xl font-serif text-fairy-charcoal font-semibold mt-0.5">6 Theme Park Moods &amp; How They Feel</h2>
+          <p class="text-xs text-fairy-muted mt-1">Click any <span class="font-semibold text-fairy-coral">Listen</span> button to hear the pronunciation. Notice how light, texture, and sound create each mood.</p>
+        </div>
+        <span class="pill-badge bg-amber-50 text-amber-800 border border-amber-200">🇮🇹 Le 6 Atmosfere dei Parchi</span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+
+        <!-- Mood 1: Nostalgic & Cozy -->
+        <div class="magical-card p-6 space-y-3.5">
+          <div class="flex items-center justify-between">
+            <span class="pill-badge bg-amber-50 text-amber-800 border border-amber-200">
+              <i class="fa-solid fa-mug-hot"></i> 1. Warm &amp; Nostalgic
+            </span>
+            <span class="text-[11px] text-stone-400 italic">🇮🇹 Accogliente &amp; Nostalgico</span>
+          </div>
+          <h3 class="text-xl font-serif font-semibold text-fairy-charcoal">Main Street U.S.A. / Radiator Springs at Dusk</h3>
+          <p class="text-xs text-stone-600 leading-relaxed">
+            Warm golden streetlamps, vintage signage, soft ragtime or acoustic music, and the smell of fresh bakery vanilla. It feels safe, timeless, and full of childhood memories.
+          </p>
+          <div class="flex flex-wrap gap-1.5 pt-1">
+            <button onclick="speak('cozy')" class="speak-btn"><i class="fa-solid fa-volume-high"></i> cozy <span class="text-stone-400">(intimo/caldo)</span></button>
+            <button onclick="speak('nostalgic')" class="speak-btn"><i class="fa-solid fa-volume-high"></i> nostalgic <span class="text-stone-400">(nostalgico)</span></button>
+            <button onclick="speak('sun-kissed')" class="speak-btn"><i class="fa-solid fa-volume-high"></i> sun-kissed <span class="text-stone-400">(baciato dal sole)</span></button>
+            <button onclick="speak('charming')" class="speak-btn"><i class="fa-solid fa-volume-high"></i> charming <span class="text-stone-400">(incantevole)</span></button>
+            <button onclick="speak('welcoming')" class="speak-btn"><i class="fa-solid fa-volume-high"></i> welcoming <span class="text-stone-400">(accogliente)</span></button>
+          </div>
+          <div class="p-3 rounded-xl bg-fairy-parchment border border-fairy-borderLight text-xs space-y-1">
+            <div class="flex items-center justify-between">
+              <span class="font-semibold text-fairy-coral">Model Sentence:</span>
+              <button onclick="speak('The warm amber glow and vintage music create a cozy, nostalgic atmosphere.')" class="speak-btn"><i class="fa-solid fa-play"></i> Listen</button>
+            </div>
+            <p class="text-stone-700">"The warm amber glow and vintage music create a <strong>cozy, nostalgic</strong> atmosphere."</p>
+            <p class="text-[11px] text-stone-500 italic">🇮🇹 La calda luce ambrata e la musica d'epoca creano un'atmosfera intima e nostalgica.</p>
+          </div>
+        </div>
+
+        <!-- Mood 2: Mysterious & Foreboding -->
+        <div class="magical-card p-6 space-y-3.5">
+          <div class="flex items-center justify-between">
+            <span class="pill-badge bg-stone-100 text-stone-700 border border-stone-300">
+              <i class="fa-solid fa-ghost"></i> 2. Mysterious &amp; Eerie
+            </span>
+            <span class="text-[11px] text-stone-400 italic">🇮🇹 Misterioso &amp; Inquietante</span>
+          </div>
+          <h3 class="text-xl font-serif font-semibold text-fairy-charcoal">Haunted Mansion / Tower of Terror</h3>
+          <p class="text-xs text-stone-600 leading-relaxed">
+            Flickering candlelight, deep shadows, weathered stone, dusty velvet, and distant thunder. It feels playful-scary—guests feel curious, slightly tense, and delightfully spooked.
+          </p>
+          <div class="flex flex-wrap gap-1.5 pt-1">
+            <button onclick="speak('eerie')" class="speak-btn"><i class="fa-solid fa-volume-high"></i> eerie <span class="text-stone-400">(inquietante)</span></button>
+            <button onclick="speak('shadowy')" class="speak-btn"><i class="fa-solid fa-volume-high"></i> shadowy <span class="text-stone-400">(ombroso)</span></button>
+            <button onclick="speak('foreboding')" class="speak-btn"><i class="fa-solid fa-volume-high"></i> foreboding <span class="text-stone-400">(minaccioso)</span></button>
+            <button onclick="speak('haunting')" class="speak-btn"><i class="fa-solid fa-volume-high"></i> haunting <span class="text-stone-400">(suggestivo/spettrale)</span></button>
+            <button onclick="speak('dimly lit')" class="speak-btn"><i class="fa-solid fa-volume-high"></i> dimly lit <span class="text-stone-400">(poco illuminato)</span></button>
+          </div>
+          <div class="p-3 rounded-xl bg-fairy-parchment border border-fairy-borderLight text-xs space-y-1">
+            <div class="flex items-center justify-between">
+              <span class="font-semibold text-fairy-coral">Model Sentence:</span>
+              <button onclick="speak('Dimly lit corridors and faded wallpaper give the hotel an eerie, mysterious mood.')" class="speak-btn"><i class="fa-solid fa-play"></i> Listen</button>
+            </div>
+            <p class="text-stone-700">"<strong>Dimly lit</strong> corridors and faded wallpaper give the hotel an <strong>eerie, mysterious</strong> mood."</p>
+            <p class="text-[11px] text-stone-500 italic">🇮🇹 I corridoi poco illuminati e la carta da parati sbiadita danno all'hotel un'atmosfera misteriosa e inquietante.</p>
+          </div>
+        </div>
+
+        <!-- Mood 3: Wild & Untamed -->
+        <div class="magical-card p-6 space-y-3.5">
+          <div class="flex items-center justify-between">
+            <span class="pill-badge bg-emerald-50 text-emerald-800 border border-emerald-200">
+              <i class="fa-solid fa-leaf"></i> 3. Wild &amp; Untamed
+            </span>
+            <span class="text-[11px] text-stone-400 italic">🇮🇹 Selvaggio &amp; Avventuroso</span>
+          </div>
+          <h3 class="text-xl font-serif font-semibold text-fairy-charcoal">Adventureland / Animal Kingdom</h3>
+          <p class="text-xs text-stone-600 leading-relaxed">
+            Dense overgrown jungle, bamboo bridges, misty waterfalls, carved totems, and rhythmic drums. It feels alive, humid, and full of hidden secrets waiting to be discovered.
+          </p>
+          <div class="flex flex-wrap gap-1.5 pt-1">
+            <button onclick="speak('lush')" class="speak-btn"><i class="fa-solid fa-volume-high"></i> lush <span class="text-stone-400">(lussureggiante)</span></button>
+            <button onclick="speak('untamed')" class="speak-btn"><i class="fa-solid fa-volume-high"></i> untamed <span class="text-stone-400">(selvaggio)</span></button>
+            <button onclick="speak('misty')" class="speak-btn"><i class="fa-solid fa-volume-high"></i> misty <span class="text-stone-400">(nebbioso/umido)</span></button>
+            <button onclick="speak('rugged')" class="speak-btn"><i class="fa-solid fa-volume-high"></i> rugged <span class="text-stone-400">(aspro/rustico)</span></button>
+            <button onclick="speak('exotic')" class="speak-btn"><i class="fa-solid fa-volume-high"></i> exotic <span class="text-stone-400">(esotico)</span></button>
+          </div>
+          <div class="p-3 rounded-xl bg-fairy-parchment border border-fairy-borderLight text-xs space-y-1">
+            <div class="flex items-center justify-between">
+              <span class="font-semibold text-fairy-coral">Model Sentence:</span>
+              <button onclick="speak('The lush foliage and misty waterfalls create an untamed, adventurous feeling.')" class="speak-btn"><i class="fa-solid fa-play"></i> Listen</button>
+            </div>
+            <p class="text-stone-700">"The <strong>lush</strong> foliage and <strong>misty</strong> waterfalls create an <strong>untamed</strong>, adventurous feeling."</p>
+            <p class="text-[11px] text-stone-500 italic">🇮🇹 Il fogliame lussureggiante e le cascate avvolte nella nebbia creano una sensazione selvaggia e avventurosa.</p>
+          </div>
+        </div>
+
+        <!-- Mood 4: Whimsical & Playful -->
+        <div class="magical-card p-6 space-y-3.5">
+          <div class="flex items-center justify-between">
+            <span class="pill-badge bg-pink-50 text-pink-700 border border-pink-200">
+              <i class="fa-solid fa-wand-sparkles"></i> 4. Whimsical &amp; Enchanted
+            </span>
+            <span class="text-[11px] text-stone-400 italic">🇮🇹 Fiabesco &amp; Giocoso</span>
+          </div>
+          <h3 class="text-xl font-serif font-semibold text-fairy-charcoal">Fantasyland / Toy Story Land</h3>
+          <p class="text-xs text-stone-600 leading-relaxed">
+            Pastel turrets, oversized colorful props, curving storybook rooflines, and joyful orchestral chimes. It feels light, imaginative, and wonderfully carefree.
+          </p>
+          <div class="flex flex-wrap gap-1.5 pt-1">
+            <button onclick="speak('whimsical')" class="speak-btn"><i class="fa-solid fa-volume-high"></i> whimsical <span class="text-stone-400">(fiabesco/bizzarro)</span></button>
+            <button onclick="speak('enchanted')" class="speak-btn"><i class="fa-solid fa-volume-high"></i> enchanted <span class="text-stone-400">(incantato)</span></button>
+            <button onclick="speak('playful')" class="speak-btn"><i class="fa-solid fa-volume-high"></i> playful <span class="text-stone-400">(giocoso)</span></button>
+            <button onclick="speak('vibrant')" class="speak-btn"><i class="fa-solid fa-volume-high"></i> vibrant <span class="text-stone-400">(vivace)</span></button>
+            <button onclick="speak('dreamlike')" class="speak-btn"><i class="fa-solid fa-volume-high"></i> dreamlike <span class="text-stone-400">(onirico)</span></button>
+          </div>
+          <div class="p-3 rounded-xl bg-fairy-parchment border border-fairy-borderLight text-xs space-y-1">
+            <div class="flex items-center justify-between">
+              <span class="font-semibold text-fairy-coral">Model Sentence:</span>
+              <button onclick="speak('Curving rooflines and vibrant colors give the village a whimsical, dreamlike charm.')" class="speak-btn"><i class="fa-solid fa-play"></i> Listen</button>
+            </div>
+            <p class="text-stone-700">"Curving rooflines and <strong>vibrant</strong> colors give the village a <strong>whimsical, dreamlike</strong> charm."</p>
+            <p class="text-[11px] text-stone-500 italic">🇮🇹 I tetti curvi e i colori vivaci donano al villaggio un fascino fiabesco e onirico.</p>
+          </div>
+        </div>
+
+        <!-- Mood 5: Sleek & Futuristic -->
+        <div class="magical-card p-6 space-y-3.5">
+          <div class="flex items-center justify-between">
+            <span class="pill-badge bg-sky-50 text-sky-800 border border-sky-200">
+              <i class="fa-solid fa-rocket"></i> 5. Futuristic &amp; Luminous
+            </span>
+            <span class="text-[11px] text-stone-400 italic">🇮🇹 Futuristico &amp; Luminoso</span>
+          </div>
+          <h3 class="text-xl font-serif font-semibold text-fairy-charcoal">Tomorrowland / EPCOT / TRON</h3>
+          <p class="text-xs text-stone-600 leading-relaxed">
+            Sleek brushed metal, sweeping aerodynamic curves, cool blue neon light, and electronic soundscapes. It feels optimistic, high-energy, and ahead of its time.
+          </p>
+          <div class="flex flex-wrap gap-1.5 pt-1">
+            <button onclick="speak('sleek')" class="speak-btn"><i class="fa-solid fa-volume-high"></i> sleek <span class="text-stone-400">(elegante/filante)</span></button>
+            <button onclick="speak('luminous')" class="speak-btn"><i class="fa-solid fa-volume-high"></i> luminous <span class="text-stone-400">(luminoso)</span></button>
+            <button onclick="speak('electric')" class="speak-btn"><i class="fa-solid fa-volume-high"></i> electric <span class="text-stone-400">(elettrizzante)</span></button>
+            <button onclick="speak('kinetic')" class="speak-btn"><i class="fa-solid fa-volume-high"></i> kinetic <span class="text-stone-400">(dinamico)</span></button>
+            <button onclick="speak('otherworldly')" class="speak-btn"><i class="fa-solid fa-volume-high"></i> otherworldly <span class="text-stone-400">(ultraterreno)</span></button>
+          </div>
+          <div class="p-3 rounded-xl bg-fairy-parchment border border-fairy-borderLight text-xs space-y-1">
+            <div class="flex items-center justify-between">
+              <span class="font-semibold text-fairy-coral">Model Sentence:</span>
+              <button onclick="speak('At night, the sweeping canopy becomes luminous and electric, feeling truly otherworldly.')" class="speak-btn"><i class="fa-solid fa-play"></i> Listen</button>
+            </div>
+            <p class="text-stone-700">"At night, the sweeping canopy becomes <strong>luminous</strong> and <strong>electric</strong>, feeling truly <strong>otherworldly</strong>."</p>
+            <p class="text-[11px] text-stone-500 italic">🇮🇹 Di notte, la grande copertura diventa luminosa ed elettrizzante, quasi di un altro mondo.</p>
+          </div>
+        </div>
+
+        <!-- Mood 6: Grand & Monumental -->
+        <div class="magical-card p-6 space-y-3.5">
+          <div class="flex items-center justify-between">
+            <span class="pill-badge bg-orange-50 text-fairy-coral border border-orange-200">
+              <i class="fa-solid fa-mountain-sun"></i> 6. Grand &amp; Epic
+            </span>
+            <span class="text-[11px] text-stone-400 italic">🇮🇹 Maestoso &amp; Epico</span>
+          </div>
+          <h3 class="text-xl font-serif font-semibold text-fairy-charcoal">Galaxy's Edge / Ornament Valley</h3>
+          <p class="text-xs text-stone-600 leading-relaxed">
+            Towering rock spires, massive weathered concrete, dramatic scale, and sweeping orchestral brass. It makes the guest feel tiny in the best possible way—humble and amazed.
+          </p>
+          <div class="flex flex-wrap gap-1.5 pt-1">
+            <button onclick="speak('monumental')" class="speak-btn"><i class="fa-solid fa-volume-high"></i> monumental <span class="text-stone-400">(monumentale)</span></button>
+            <button onclick="speak('breathtaking')" class="speak-btn"><i class="fa-solid fa-volume-high"></i> breathtaking <span class="text-stone-400">(mozzafiato)</span></button>
+            <button onclick="speak('imposing')" class="speak-btn"><i class="fa-solid fa-volume-high"></i> imposing <span class="text-stone-400">(imponente)</span></button>
+            <button onclick="speak('cinematic')" class="speak-btn"><i class="fa-solid fa-volume-high"></i> cinematic <span class="text-stone-400">(cinematografico)</span></button>
+            <button onclick="speak('immersive')" class="speak-btn"><i class="fa-solid fa-volume-high"></i> immersive <span class="text-stone-400">(immersivo)</span></button>
+          </div>
+          <div class="p-3 rounded-xl bg-fairy-parchment border border-fairy-borderLight text-xs space-y-1">
+            <div class="flex items-center justify-between">
+              <span class="font-semibold text-fairy-coral">Model Sentence:</span>
+              <button onclick="speak('The towering rockwork feels monumental and cinematic from the very first step.')" class="speak-btn"><i class="fa-solid fa-play"></i> Listen</button>
+            </div>
+            <p class="text-stone-700">"The towering rockwork feels <strong>monumental</strong> and <strong>cinematic</strong> from the very first step."</p>
+            <p class="text-[11px] text-stone-500 italic">🇮🇹 Le imponenti formazioni rocciose trasmettono una sensazione monumentale e cinematografica fin dal primo passo.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================== -->
+    <!-- PART 2: GUEST FEELINGS & THE EMOTIONAL ARC                     -->
+    <!-- ============================================================== -->
+    <section id="guest-emotions" class="space-y-6">
+      <div class="border-b border-fairy-border/80 pb-3 flex flex-wrap items-end justify-between gap-2">
+        <div>
+          <span class="text-xs uppercase tracking-wider text-fairy-gold font-semibold block">Part 2 • The Guest's Heart</span>
+          <h2 class="text-2xl sm:text-3xl font-serif text-fairy-charcoal font-semibold mt-0.5">How Guests Feel: The 5-Stage Theme Park Arc</h2>
+          <p class="text-xs text-fairy-muted mt-1">Notice the grammar pattern: <strong>Things/Themes</strong> are <em>-ing</em> (exciting, enchanting, thrilling). <strong>Guests</strong> feel <em>-ed</em> (excited, enchanted, thrilled).</p>
+        </div>
+        <span class="pill-badge bg-orange-50 text-fairy-coral border border-orange-200">🇮🇹 Il Viaggio Emotivo dell'Ospite</span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-5 gap-4">
+
+        <!-- Stage 1 -->
+        <div class="magical-card p-5 space-y-2.5 flex flex-col justify-between">
+          <div class="space-y-2">
+            <div class="text-xs font-mono text-fairy-gold font-semibold">STAGE 01 • ARRIVAL</div>
+            <h3 class="font-serif text-lg font-semibold text-fairy-charcoal">Wonder &amp; Awe</h3>
+            <p class="text-[11px] text-stone-500 italic">🇮🇹 Meraviglia e Stupore</p>
+            <ul class="text-xs space-y-1.5 text-stone-700 pt-1">
+              <li>• <strong>awe-struck</strong> <span class="text-stone-400">(colpito da stupore)</span></li>
+              <li>• <strong>enchanted</strong> <span class="text-stone-400">(incantato)</span></li>
+              <li>• <strong>transported</strong> <span class="text-stone-400">(trasportato altrove)</span></li>
+              <li>• <strong>curious</strong> <span class="text-stone-400">(curioso)</span></li>
+            </ul>
+          </div>
+          <p class="text-[11px] text-stone-600 pt-2 border-t border-fairy-borderLight">
+            <em>"Guests feel <strong>transported</strong> the moment they pass under the train station."</em>
+          </p>
+        </div>
+
+        <!-- Stage 2 -->
+        <div class="magical-card p-5 space-y-2.5 flex flex-col justify-between">
+          <div class="space-y-2">
+            <div class="text-xs font-mono text-fairy-gold font-semibold">STAGE 02 • THE QUEUE</div>
+            <h3 class="font-serif text-lg font-semibold text-fairy-charcoal">Anticipation</h3>
+            <p class="text-[11px] text-stone-500 italic">🇮🇹 Attesa e Suspense</p>
+            <ul class="text-xs space-y-1.5 text-stone-700 pt-1">
+              <li>• <strong>intrigued</strong> <span class="text-stone-400">(incuriosito)</span></li>
+              <li>• <strong>on edge</strong> <span class="text-stone-400">(sul chi vive / teso)</span></li>
+              <li>• <strong>breathless</strong> <span class="text-stone-400">(senza fiato)</span></li>
+              <li>• <strong>eager</strong> <span class="text-stone-400">(impaziente)</span></li>
+            </ul>
+          </div>
+          <p class="text-[11px] text-stone-600 pt-2 border-t border-fairy-borderLight">
+            <em>"Hearing the distant scream makes riders feel <strong>eager</strong> yet slightly <strong>on edge</strong>."</em>
+          </p>
+        </div>
+
+        <!-- Stage 3 -->
+        <div class="magical-card p-5 space-y-2.5 flex flex-col justify-between">
+          <div class="space-y-2">
+            <div class="text-xs font-mono text-fairy-gold font-semibold">STAGE 03 • DARK RIDE</div>
+            <h3 class="font-serif text-lg font-semibold text-fairy-charcoal">Playful Fear</h3>
+            <p class="text-[11px] text-stone-500 italic">🇮🇹 Brivido Giocoso</p>
+            <ul class="text-xs space-y-1.5 text-stone-700 pt-1">
+              <li>• <strong>spooked</strong> <span class="text-stone-400">(spaventato per gioco)</span></li>
+              <li>• <strong>uneasy</strong> <span class="text-stone-400">(a disagio / inquieto)</span></li>
+              <li>• <strong>spellbound</strong> <span class="text-stone-400">(stregato / rapito)</span></li>
+              <li>• <strong>startled</strong> <span class="text-stone-400">(colto di sorpresa)</span></li>
+            </ul>
+          </div>
+          <p class="text-[11px] text-stone-600 pt-2 border-t border-fairy-borderLight">
+            <em>"Guests feel <strong>spellbound</strong>—never truly terrified, just delightfully <strong>spooked</strong>."</em>
+          </p>
+        </div>
+
+        <!-- Stage 4 -->
+        <div class="magical-card p-5 space-y-2.5 flex flex-col justify-between">
+          <div class="space-y-2">
+            <div class="text-xs font-mono text-fairy-gold font-semibold">STAGE 04 • CLIMAX</div>
+            <h3 class="font-serif text-lg font-semibold text-fairy-charcoal">Exhilaration</h3>
+            <p class="text-[11px] text-stone-500 italic">🇮🇹 Adrenalina e Gioia</p>
+            <ul class="text-xs space-y-1.5 text-stone-700 pt-1">
+              <li>• <strong>exhilarated</strong> <span class="text-stone-400">(esaltato / euforico)</span></li>
+              <li>• <strong>weightless</strong> <span class="text-stone-400">(senza peso)</span></li>
+              <li>• <strong>carefree</strong> <span class="text-stone-400">(spensierato)</span></li>
+              <li>• <strong>electrified</strong> <span class="text-stone-400">(elettrizzato)</span></li>
+            </ul>
+          </div>
+          <p class="text-[11px] text-stone-600 pt-2 border-t border-fairy-borderLight">
+            <em>"As the car bursts into the sunlight, everyone feels <strong>exhilarated</strong> and <strong>carefree</strong>."</em>
+          </p>
+        </div>
+
+        <!-- Stage 5 -->
+        <div class="magical-card p-5 space-y-2.5 flex flex-col justify-between">
+          <div class="space-y-2">
+            <div class="text-xs font-mono text-fairy-gold font-semibold">STAGE 05 • DUSK / EXIT</div>
+            <h3 class="font-serif text-lg font-semibold text-fairy-charcoal">Warm Nostalgia</h3>
+            <p class="text-[11px] text-stone-500 italic">🇮🇹 Nostalgia e Calore</p>
+            <ul class="text-xs space-y-1.5 text-stone-700 pt-1">
+              <li>• <strong>nostalgic</strong> <span class="text-stone-400">(nostalgico)</span></li>
+              <li>• <strong>comforted</strong> <span class="text-stone-400">(rassicurato / coccolato)</span></li>
+              <li>• <strong>wistful</strong> <span class="text-stone-400">(malinconico-dolce)</span></li>
+              <li>• <strong>content</strong> <span class="text-stone-400">(appagato / sereno)</span></li>
+            </ul>
+          </div>
+          <p class="text-[11px] text-stone-600 pt-2 border-t border-fairy-borderLight">
+            <em>"Walking out under the glowing lanterns, families feel <strong>content</strong> and gently <strong>wistful</strong>."</em>
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================== -->
+    <!-- PART 3: ITALIAN-TO-ENGLISH FALSE FRIENDS & TRAPS               -->
+    <!-- ============================================================== -->
+    <section id="false-friends" class="space-y-5">
+      <div class="border-b border-fairy-border/80 pb-3">
+        <span class="text-xs uppercase tracking-wider text-fairy-gold font-semibold block">Part 3 • Precision Check for Italian Designers</span>
+        <h2 class="text-2xl font-serif text-fairy-charcoal font-semibold mt-0.5">5 Italian-to-English Traps When Describing Feelings</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="magical-card p-5 space-y-2 border-l-4 border-l-fairy-coral">
+          <div class="text-xs font-semibold text-fairy-coral">1. "Emozione / Emozionante"</div>
+          <p class="text-xs text-stone-600">
+            ❌ Don't say: <em>"The rollercoaster was very emotional."</em> (That sounds like you cried!)
+          </p>
+          <p class="text-xs text-emerald-800 bg-emerald-50 p-2.5 rounded-xl">
+            ✅ Say: <strong>"thrilling"</strong> (adrenalinico), <strong>"exciting"</strong> (entusiasmante), or <strong>"moving"</strong> (commovente, for fireworks/music).
+          </p>
+        </div>
+
+        <div class="magical-card p-5 space-y-2 border-l-4 border-l-fairy-coral">
+          <div class="text-xs font-semibold text-fairy-coral">2. "Suggestivo"</div>
+          <p class="text-xs text-stone-600">
+            ❌ Don't say: <em>"The dark corridor is very suggestive."</em> (In English, "suggestive" often means inappropriate/flirty!)
+          </p>
+          <p class="text-xs text-emerald-800 bg-emerald-50 p-2.5 rounded-xl">
+            ✅ Say: <strong>"evocative"</strong>, <strong>"atmospheric"</strong>, or <strong>"haunting"</strong>.
+          </p>
+        </div>
+
+        <div class="magical-card p-5 space-y-2 border-l-4 border-l-fairy-coral">
+          <div class="text-xs font-semibold text-fairy-coral">3. "Coinvolgente"</div>
+          <p class="text-xs text-stone-600">
+            ❌ Avoid: <em>"involving"</em> (rarely used for spaces).
+          </p>
+          <p class="text-xs text-emerald-800 bg-emerald-50 p-2.5 rounded-xl">
+            ✅ Say: <strong>"immersive"</strong> (per spazi), <strong>"captivating"</strong>, or <strong>"engaging"</strong>.
+          </p>
+        </div>
+
+        <div class="magical-card p-5 space-y-2 border-l-4 border-l-fairy-gold">
+          <div class="text-xs font-semibold text-fairy-gold">4. "Spaventoso" (in a fun park!)</div>
+          <p class="text-xs text-stone-600">
+            ⚠️ <em>"Horrifying"</em> or <em>"terrifying"</em> sounds like a real disaster, not a fun Disney ride.
+          </p>
+          <p class="text-xs text-emerald-800 bg-emerald-50 p-2.5 rounded-xl">
+            ✅ Say: <strong>"spooky"</strong>, <strong>"eerie"</strong>, or <strong>"spine-tingling"</strong> (da brividi lungo la schiena).
+          </p>
+        </div>
+
+        <div class="magical-card p-5 space-y-2 border-l-4 border-l-fairy-gold">
+          <div class="text-xs font-semibold text-fairy-gold">5. "-ING" vs "-ED" Feelings</div>
+          <p class="text-xs text-stone-600">
+            ❌ Don't say: <em>"I am very exciting in this land!"</em>
+          </p>
+          <p class="text-xs text-emerald-800 bg-emerald-50 p-2.5 rounded-xl">
+            ✅ Rule: <strong>The theme</strong> is <em>exciting / enchanting</em>. <strong>I / Guests</strong> feel <em>excited / enchanted</em>.
+          </p>
+        </div>
+
+        <div class="magical-card p-5 space-y-2 border-l-4 border-l-fairy-sage">
+          <div class="text-xs font-semibold text-fairy-sage">Bonus: "Senso di..."</div>
+          <p class="text-xs text-stone-600">
+            How to translate <em>"dà un senso di pace / meraviglia / mistero"</em> naturally:
+          </p>
+          <p class="text-xs text-emerald-800 bg-emerald-50 p-2.5 rounded-xl">
+            ✅ Say: <strong>"It creates a sense of..."</strong> (wonder / calm / mystery / nostalgia).
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================== -->
+    <!-- PART 4: INTERACTIVE WORD UPGRADE CLINIC                        -->
+    <!-- ============================================================== -->
+    <section id="upgrade-clinic" class="space-y-5">
+      <div class="border-b border-fairy-border/80 pb-3 flex flex-wrap items-end justify-between gap-2">
+        <div>
+          <span class="text-xs uppercase tracking-wider text-fairy-gold font-semibold block">Part 4 • Interactive Clinic</span>
+          <h2 class="text-2xl font-serif text-fairy-charcoal font-semibold mt-0.5">Upgrade the Flat Word! (Click to Reveal)</h2>
+          <p class="text-xs text-fairy-muted mt-1">In design reviews, try replacing generic words with <strong>1 Theme Mood Word + 1 Guest Feeling</strong>.</p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+
+        <!-- Upgrade 1 -->
+        <div onclick="this.classList.toggle('revealed')" class="upgrade-card magical-card p-5 cursor-pointer hover:border-fairy-coral">
+          <div class="flex items-center justify-between">
+            <span class="text-sm font-semibold text-stone-500 line-through">"The entrance is very nice and warm."</span>
+            <span class="pill-badge bg-orange-50 text-fairy-coral text-[11px]">Click to Upgrade</span>
+          </div>
+          <p class="upgrade-prompt-hint text-xs text-stone-400 mt-2 italic">Tap to see the Imagineering Mood + Emotion upgrade...</p>
+          <div class="upgrade-answer mt-3 pt-3 border-t border-fairy-borderLight space-y-1.5 text-xs">
+            <p class="text-fairy-charcoal font-medium">✨ "The entrance feels <strong>cozy and welcoming</strong>, making guests feel <strong>at home and nostalgic</strong>."</p>
+            <p class="text-stone-500 italic">🇮🇹 L'ingresso risulta intimo e accogliente, facendo sentire gli ospiti a casa e un po' nostalgici.</p>
+          </div>
+        </div>
+
+        <!-- Upgrade 2 -->
+        <div onclick="this.classList.toggle('revealed')" class="upgrade-card magical-card p-5 cursor-pointer hover:border-fairy-coral">
+          <div class="flex items-center justify-between">
+            <span class="text-sm font-semibold text-stone-500 line-through">"The haunted house is dark and scary."</span>
+            <span class="pill-badge bg-orange-50 text-fairy-coral text-[11px]">Click to Upgrade</span>
+          </div>
+          <p class="upgrade-prompt-hint text-xs text-stone-400 mt-2 italic">Tap to see the Imagineering Mood + Emotion upgrade...</p>
+          <div class="upgrade-answer mt-3 pt-3 border-t border-fairy-borderLight space-y-1.5 text-xs">
+            <p class="text-fairy-charcoal font-medium">✨ "The mansion has an <strong>eerie, shadowy</strong> atmosphere that leaves guests feeling <strong>intrigued and playfully spooked</strong>."</p>
+            <p class="text-stone-500 italic">🇮🇹 La dimora ha un'atmosfera ombrosa e inquietante che lascia gli ospiti incuriositi e spaventati per gioco.</p>
+          </div>
+        </div>
+
+        <!-- Upgrade 3 -->
+        <div onclick="this.classList.toggle('revealed')" class="upgrade-card magical-card p-5 cursor-pointer hover:border-fairy-coral">
+          <div class="flex items-center justify-between">
+            <span class="text-sm font-semibold text-stone-500 line-through">"The fast ride is really exciting."</span>
+            <span class="pill-badge bg-orange-50 text-fairy-coral text-[11px]">Click to Upgrade</span>
+          </div>
+          <p class="upgrade-prompt-hint text-xs text-stone-400 mt-2 italic">Tap to see the Imagineering Mood + Emotion upgrade...</p>
+          <div class="upgrade-answer mt-3 pt-3 border-t border-fairy-borderLight space-y-1.5 text-xs">
+            <p class="text-fairy-charcoal font-medium">✨ "The final launch is <strong>electric and kinetic</strong>—riders feel <strong>weightless and completely exhilarated</strong>."</p>
+            <p class="text-stone-500 italic">🇮🇹 Il lancio finale è elettrizzante e dinamico: chi è a bordo si sente leggero e totalmente esaltato.</p>
+          </div>
+        </div>
+
+        <!-- Upgrade 4 -->
+        <div onclick="this.classList.toggle('revealed')" class="upgrade-card magical-card p-5 cursor-pointer hover:border-fairy-coral">
+          <div class="flex items-center justify-between">
+            <span class="text-sm font-semibold text-stone-500 line-through">"The big mountains look cool."</span>
+            <span class="pill-badge bg-orange-50 text-fairy-coral text-[11px]">Click to Upgrade</span>
+          </div>
+          <p class="upgrade-prompt-hint text-xs text-stone-400 mt-2 italic">Tap to see the Imagineering Mood + Emotion upgrade...</p>
+          <div class="upgrade-answer mt-3 pt-3 border-t border-fairy-borderLight space-y-1.5 text-xs">
+            <p class="text-fairy-charcoal font-medium">✨ "The <strong>monumental, sun-bleached</strong> peaks feel <strong>cinematic</strong>, leaving visitors <strong>awe-struck</strong>."</p>
+            <p class="text-stone-500 italic">🇮🇹 Le vette monumentali e schiarite dal sole hanno un tono cinematografico e lasciano i visitatori pieni di stupore.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================== -->
+    <!-- PART 5: 4 ARCHITECTURAL SENTENCE FORMULAS                      -->
+    <!-- ============================================================== -->
+    <section id="formulas" class="space-y-5">
+      <div class="border-b border-fairy-border/80 pb-3">
+        <span class="text-xs uppercase tracking-wider text-fairy-gold font-semibold block">Part 5 • Speaking Scaffolds</span>
+        <h2 class="text-2xl font-serif text-fairy-charcoal font-semibold mt-0.5">4 Formulas to Connect Design → Theme Mood → Guest Feeling</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="magical-card p-5 space-y-2">
+          <span class="text-xs font-mono font-semibold text-fairy-coral">FORMULA A • LIGHT &amp; MATERIAL → MOOD</span>
+          <p class="text-xs bg-fairy-parchment p-3 rounded-xl border border-fairy-borderLight font-medium text-stone-700">
+            "The <span class="text-fairy-coral">[lighting / material]</span> creates a <span class="text-fairy-gold">[theme mood]</span> atmosphere, so guests immediately feel <span class="text-fairy-sage">[emotion]</span>."
+          </p>
+          <p class="text-xs text-stone-600">
+            <strong>Example:</strong> "The warm amber lanterns create a cozy, nostalgic atmosphere, so guests immediately feel welcomed."
+          </p>
+        </div>
+
+        <div class="magical-card p-5 space-y-2">
+          <span class="text-xs font-mono font-semibold text-fairy-coral">FORMULA B • SENSORY IMMERSION</span>
+          <p class="text-xs bg-fairy-parchment p-3 rounded-xl border border-fairy-borderLight font-medium text-stone-700">
+            "As guests step into <span class="text-fairy-coral">[land / room]</span>, the <span class="text-fairy-gold">[sound / smell / texture]</span> makes them feel <span class="text-fairy-sage">[emotion]</span>."
+          </p>
+          <p class="text-xs text-stone-600">
+            <strong>Example:</strong> "As guests step into the jungle temple, the misty air and distant drums make them feel curious and on edge."
+          </p>
+        </div>
+
+        <div class="magical-card p-5 space-y-2">
+          <span class="text-xs font-mono font-semibold text-fairy-coral">FORMULA C • EMOTIONAL CONTRAST</span>
+          <p class="text-xs bg-fairy-parchment p-3 rounded-xl border border-fairy-borderLight font-medium text-stone-700">
+            "We contrast a <span class="text-fairy-coral">[warm / calm]</span> entrance with a <span class="text-fairy-gold">[dark / eerie]</span> corridor to build <span class="text-fairy-sage">[anticipation / suspense]</span>."
+          </p>
+          <p class="text-xs text-stone-600">
+            <strong>Example:</strong> "We contrast a sunny garden entrance with a dimly lit hallway to build quiet suspense."
+          </p>
+        </div>
+
+        <div class="magical-card p-5 space-y-2">
+          <span class="text-xs font-mono font-semibold text-fairy-coral">FORMULA D • THE EMOTIONAL PAYOFF</span>
+          <p class="text-xs bg-fairy-parchment p-3 rounded-xl border border-fairy-borderLight font-medium text-stone-700">
+            "By the end of the experience, guests feel <span class="text-fairy-coral">[emotion 1]</span> and <span class="text-fairy-gold">[emotion 2]</span>—like they visited another world."
+          </p>
+          <p class="text-xs text-stone-600">
+            <strong>Example:</strong> "By the end of the ride, guests feel exhilarated and carefree—like they truly visited another world."
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================== -->
+    <!-- PART 6: INTERACTIVE PRACTICE LAB                               -->
+    <!-- ============================================================== -->
+    <section id="interactive-lab" class="space-y-6">
+      <div class="border-b border-fairy-border/80 pb-3">
+        <span class="text-xs uppercase tracking-wider text-fairy-gold font-semibold block">Part 6 • Interactive Practice Lab</span>
+        <h2 class="text-2xl font-serif text-fairy-charcoal font-semibold mt-0.5">Test Your Instinct &amp; Build Your Mood Pitch</h2>
+      </div>
+
+      <!-- Exercise 1: Quiz -->
+      <div class="magical-card p-6 space-y-5">
+        <div class="flex items-center justify-between">
+          <h3 class="font-serif text-xl font-semibold text-fairy-charcoal">Exercise 1: Match the Theme to the Feeling</h3>
+          <span id="quiz-score" class="pill-badge bg-amber-50 text-amber-800 border border-amber-200">Score: 0 / 4</span>
+        </div>
+
+        <div id="quiz-container" class="space-y-4">
+          <!-- Question 1 -->
+          <div class="p-4 rounded-xl bg-fairy-parchment border border-fairy-borderLight space-y-2.5" data-answer="b">
+            <p class="text-xs font-medium text-fairy-charcoal">1. A twilight desert street with glowing neon signs, vintage cars, and warm acoustic guitar music feels...</p>
+            <div class="flex flex-wrap gap-2">
+              <button onclick="checkQuiz(this, 'a')" class="quiz-opt px-3 py-1.5 rounded-lg bg-white border border-fairy-border text-xs hover:border-fairy-coral">a) eerie and foreboding</button>
+              <button onclick="checkQuiz(this, 'b')" class="quiz-opt px-3 py-1.5 rounded-lg bg-white border border-fairy-border text-xs hover:border-fairy-coral">b) cozy and nostalgic</button>
+              <button onclick="checkQuiz(this, 'c')" class="quiz-opt px-3 py-1.5 rounded-lg bg-white border border-fairy-border text-xs hover:border-fairy-coral">c) sleek and futuristic</button>
+            </div>
+            <p class="quiz-feedback text-[11px] hidden"></p>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="p-4 rounded-xl bg-fairy-parchment border border-fairy-borderLight space-y-2.5" data-answer="c">
+            <p class="text-xs font-medium text-fairy-charcoal">2. In a Haunted Mansion corridor with flickering candles and whispering portraits, guests feel...</p>
+            <div class="flex flex-wrap gap-2">
+              <button onclick="checkQuiz(this, 'a')" class="quiz-opt px-3 py-1.5 rounded-lg bg-white border border-fairy-border text-xs hover:border-fairy-coral">a) carefree and sun-kissed</button>
+              <button onclick="checkQuiz(this, 'b')" class="quiz-opt px-3 py-1.5 rounded-lg bg-white border border-fairy-border text-xs hover:border-fairy-coral">b) emotional and cozy</button>
+              <button onclick="checkQuiz(this, 'c')" class="quiz-opt px-3 py-1.5 rounded-lg bg-white border border-fairy-border text-xs hover:border-fairy-coral">c) intrigued and playfully spooked</button>
+            </div>
+            <p class="quiz-feedback text-[11px] hidden"></p>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="p-4 rounded-xl bg-fairy-parchment border border-fairy-borderLight space-y-2.5" data-answer="a">
+            <p class="text-xs font-medium text-fairy-charcoal">3. You want to say in English: <em>"Questo corridoio è molto suggestivo."</em> Which is the best translation?</p>
+            <div class="flex flex-wrap gap-2">
+              <button onclick="checkQuiz(this, 'a')" class="quiz-opt px-3 py-1.5 rounded-lg bg-white border border-fairy-border text-xs hover:border-fairy-coral">a) This corridor is very evocative / atmospheric.</button>
+              <button onclick="checkQuiz(this, 'b')" class="quiz-opt px-3 py-1.5 rounded-lg bg-white border border-fairy-border text-xs hover:border-fairy-coral">b) This corridor is very suggestive.</button>
+              <button onclick="checkQuiz(this, 'c')" class="quiz-opt px-3 py-1.5 rounded-lg bg-white border border-fairy-border text-xs hover:border-fairy-coral">c) This corridor is very emotional.</button>
+            </div>
+            <p class="quiz-feedback text-[11px] hidden"></p>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="p-4 rounded-xl bg-fairy-parchment border border-fairy-borderLight space-y-2.5" data-answer="b">
+            <p class="text-xs font-medium text-fairy-charcoal">4. When a roller coaster launches into the open sky at 65 mph, riders feel...</p>
+            <div class="flex flex-wrap gap-2">
+              <button onclick="checkQuiz(this, 'a')" class="quiz-opt px-3 py-1.5 rounded-lg bg-white border border-fairy-border text-xs hover:border-fairy-coral">a) wistful and dimly lit</button>
+              <button onclick="checkQuiz(this, 'b')" class="quiz-opt px-3 py-1.5 rounded-lg bg-white border border-fairy-border text-xs hover:border-fairy-coral">b) weightless and exhilarated</button>
+              <button onclick="checkQuiz(this, 'c')" class="quiz-opt px-3 py-1.5 rounded-lg bg-white border border-fairy-border text-xs hover:border-fairy-coral">c) uneasy and shadowy</button>
+            </div>
+            <p class="quiz-feedback text-[11px] hidden"></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Exercise 2: Interactive Sentence Builder -->
+      <div class="magical-card p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h3 class="font-serif text-xl font-semibold text-fairy-charcoal">Exercise 2: Imagineering Mood &amp; Emotion Builder</h3>
+            <p class="text-xs text-fairy-muted">Choose one option in each column, then read your sentence out loud!</p>
+          </div>
+          <button onclick="speakBuiltSentence()" class="sparkle-btn px-4 py-2 rounded-full text-xs font-medium inline-flex items-center gap-1.5">
+            <i class="fa-solid fa-volume-high"></i> Listen to My Sentence
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
+          <div class="space-y-1">
+            <label class="font-semibold text-stone-600 block">1. The Space / Land</label>
+            <select id="b-space" onchange="updateBuilder()" class="w-full p-2.5 rounded-xl border border-fairy-border bg-fairy-parchment">
+              <option value="the rustic canyon portal">the rustic canyon portal</option>
+              <option value="the dimly lit Victorian hallway">the dimly lit Victorian hallway</option>
+              <option value="Main Street at golden hour">Main Street at golden hour</option>
+              <option value="the misty jungle temple">the misty jungle temple</option>
+              <option value="the luminous neon plaza">the luminous neon plaza</option>
+            </select>
+          </div>
+          <div class="space-y-1">
+            <label class="font-semibold text-stone-600 block">2. Sensory Detail</label>
+            <select id="b-detail" onchange="updateBuilder()" class="w-full p-2.5 rounded-xl border border-fairy-border bg-fairy-parchment">
+              <option value="warm amber lanterns and soft music">warm amber lanterns and soft music</option>
+              <option value="flickering candlelight and weathered stone">flickering candlelight and weathered stone</option>
+              <option value="towering red-rock cliffs">towering red-rock cliffs</option>
+              <option value="lush foliage and distant drums">lush foliage and distant drums</option>
+              <option value="sweeping curves and cool blue light">sweeping curves and cool blue light</option>
+            </select>
+          </div>
+          <div class="space-y-1">
+            <label class="font-semibold text-stone-600 block">3. Theme Mood</label>
+            <select id="b-mood" onchange="updateBuilder()" class="w-full p-2.5 rounded-xl border border-fairy-border bg-fairy-parchment">
+              <option value="cozy and nostalgic">cozy and nostalgic</option>
+              <option value="eerie and mysterious">eerie and mysterious</option>
+              <option value="monumental and cinematic">monumental and cinematic</option>
+              <option value="untamed and exotic">untamed and exotic</option>
+              <option value="sleek and otherworldly">sleek and otherworldly</option>
+            </select>
+          </div>
+          <div class="space-y-1">
+            <label class="font-semibold text-stone-600 block">4. Guest Emotion</label>
+            <select id="b-emotion" onchange="updateBuilder()" class="w-full p-2.5 rounded-xl border border-fairy-border bg-fairy-parchment">
+              <option value="transported and deeply comforted">transported and deeply comforted</option>
+              <option value="intrigued and playfully spooked">intrigued and playfully spooked</option>
+              <option value="awe-struck and curious to explore">awe-struck and curious to explore</option>
+              <option value="thrilled and on edge">thrilled and on edge</option>
+              <option value="weightless and completely exhilarated">weightless and completely exhilarated</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="builder-output" class="p-4 rounded-2xl bg-orange-50/60 border border-orange-200 text-sm font-serif text-fairy-charcoal leading-relaxed">
+          As guests step into <strong>the rustic canyon portal</strong>, the <strong>warm amber lanterns and soft music</strong> create a <strong>cozy and nostalgic</strong> atmosphere—making everyone feel <strong>transported and deeply comforted</strong>.
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================== -->
+    <!-- PART 7: 50-MINUTE LIVE LESSON FLOW                             -->
+    <!-- ============================================================== -->
+    <section id="lesson-plan" class="space-y-4">
+      <div class="border-b border-fairy-border/80 pb-3">
+        <span class="text-xs uppercase tracking-wider text-fairy-gold font-semibold block">Part 7 • 50-Minute Live Class Blueprint</span>
+        <h2 class="text-2xl font-serif text-fairy-charcoal font-semibold mt-0.5">Step-by-Step Lesson Flow (Per la Lezione)</h2>
+      </div>
+
+      <div class="magical-card p-6 space-y-4 text-xs text-stone-700 leading-relaxed">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="p-4 rounded-xl bg-fairy-parchment border border-fairy-borderLight space-y-1.5">
+            <div class="font-semibold text-fairy-coral">00:00–08:00 • Warm-Up: First Memory of a Theme Park</div>
+            <p>Ask Alessia: <em>"Think of a theme park or historic place you visited. Before going on any ride, what did the atmosphere feel like? Was it cozy, grand, mysterious, or playful?"</em></p>
+          </div>
+          <div class="p-4 rounded-xl bg-fairy-parchment border border-fairy-borderLight space-y-1.5">
+            <div class="font-semibold text-fairy-coral">08:00–20:00 • The 6 Theme Moods &amp; Guest Arc</div>
+            <p>Explore Part 1 &amp; Part 2 together. Alessia chooses 2 moods she loves designing most (e.g., <em>Warm &amp; Nostalgic</em> vs. <em>Mysterious &amp; Eerie</em>) and reads the model sentences aloud.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-fairy-parchment border border-fairy-borderLight space-y-1.5">
+            <div class="font-semibold text-fairy-coral">20:00–32:00 • Italian Traps &amp; Word Upgrade Clinic</div>
+            <p>Review the 5 Italian traps (especially <em>emozionante</em> &amp; <em>suggestivo</em>), then click through the 4 "Flat Word → Imagineering Word" upgrades together.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-fairy-parchment border border-fairy-borderLight space-y-1.5">
+            <div class="font-semibold text-fairy-coral">32:00–45:00 • 90-Second Creative Pitch Roleplay</div>
+            <p><strong>Prompt:</strong> <em>"Alessia, describe the emotional journey of a guest walking from the sunny entrance of a park into a mysterious dark-ride queue, and finally out into a thrilling finale. Use at least 3 mood words and 3 guest feelings."</em></p>
+          </div>
+        </div>
+        <div class="p-3.5 rounded-xl bg-emerald-50/70 border border-emerald-200 text-emerald-900">
+          <strong>45:00–50:00 • Wrap-Up &amp; Recast:</strong> Praise Alessia's natural architectural imagery, note 2–3 upgraded phrases in chat, and assign the Interactive Sentence Builder as a 2-minute voice practice!
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center text-xs text-fairy-muted pt-6 border-t border-fairy-border/70 font-light space-y-1">
+      <div>The Magic of English • Lesson 02 for Alessia</div>
+      <div class="text-[11px] text-stone-400">Themed Entertainment Architecture &amp; Spatial Storytelling Studio</div>
+    </footer>
+
+  </div>
+
+  <script>
+    // Web Speech API Pronunciation Helper
+    function speak(text) {
+      if (!('speechSynthesis' in window)) return;
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.lang = 'en-US';
+      utter.rate = 0.92;
+      window.speechSynthesis.speak(utter);
+    }
+
+    // Quiz Logic
+    let quizScore = 0;
+    const answeredQuestions = new Set();
+
+    function checkQuiz(btn, chosen) {
+      const card = btn.closest('[data-answer]');
+      const correct = card.getAttribute('data-answer');
+      const feedback = card.querySelector('.quiz-feedback');
+      const buttons = card.querySelectorAll('.quiz-opt');
+
+      if (card.dataset.done === 'true') return;
+      card.dataset.done = 'true';
+
+      buttons.forEach(b => {
+        b.disabled = true;
+        b.classList.add('opacity-70');
+      });
+
+      feedback.classList.remove('hidden');
+      if (chosen === correct) {
+        quizScore++;
+        btn.classList.remove('opacity-70', 'bg-white');
+        btn.classList.add('bg-emerald-100', 'border-emerald-400', 'text-emerald-900', 'font-semibold');
+        feedback.textContent = '✅ Perfetto! Great match between the theme atmosphere and guest feeling.';
+        feedback.classList.add('text-emerald-700');
+      } else {
+        btn.classList.remove('opacity-70', 'bg-white');
+        btn.classList.add('bg-red-50', 'border-red-300', 'text-red-800');
+        feedback.textContent = `💡 Good try! The best answer is (${correct}) — notice how the sensory details shape the emotion.`;
+        feedback.classList.add('text-amber-700');
+      }
+      document.getElementById('quiz-score').textContent = `Score: ${quizScore} / 4`;
+    }
+
+    // Sentence Builder Logic
+    function updateBuilder() {
+      const space = document.getElementById('b-space').value;
+      const detail = document.getElementById('b-detail').value;
+      const mood = document.getElementById('b-mood').value;
+      const emotion = document.getElementById('b-emotion').value;
+
+      document.getElementById('builder-output').innerHTML =
+        `As guests step into <strong>${space}</strong>, the <strong>${detail}</strong> create a <strong>${mood}</strong> atmosphere—making everyone feel <strong>${emotion}</strong>.`;
+    }
+
+    function speakBuiltSentence() {
+      const text = document.getElementById('builder-output').innerText;
+      speak(text);
+    }
+  </script>
+
+</body>
+</html>
